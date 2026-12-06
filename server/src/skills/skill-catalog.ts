@@ -1,0 +1,41 @@
+/**
+ * Canonical skill names and the aliases that identify them in resume text.
+ * Placeholder for an ML/LLM extractor; see docs/ARCHITECTURE.md "Matching".
+ */
+export const SKILL_CATALOG: Record<string, string[]> = {
+  JavaScript: ['javascript', 'js', 'ecmascript', 'es6'],
+  TypeScript: ['typescript', 'ts'],
+  React: ['react', 'react.js', 'reactjs'],
+  'React Native': ['react native', 'react-native'],
+  'Next.js': ['next.js', 'nextjs'],
+  'Node.js': ['node.js', 'nodejs', 'node'],
+  GraphQL: ['graphql'],
+  'REST APIs': ['rest api', 'rest apis', 'restful'],
+  PostgreSQL: ['postgresql', 'postgres'],
+  CSS: ['css', 'css3', 'sass', 'scss', 'tailwind'],
+  'Framer Motion': ['framer motion', 'framer-motion'],
+  Animations: ['animation', 'animations', 'motion design'],
+  Figma: ['figma'],
+  'Design Systems': ['design system', 'design systems', 'component library'],
+  Accessibility: ['accessibility', 'a11y', 'wcag'],
+  'D3.js': ['d3', 'd3.js'],
+  Maps: ['mapbox', 'deck.gl', 'leaflet', 'maps'],
+  WebGL: ['webgl', 'three.js', 'threejs'],
+  Electron: ['electron'],
+  Performance: [
+    'web performance',
+    'performance optimization',
+    'web vitals',
+    'profiling',
+  ],
+  Testing: ['testing', 'jest', 'vitest', 'playwright', 'cypress', 'unit tests'],
+  'CI/CD': ['ci/cd', 'ci', 'continuous integration', 'github actions'],
+  Kubernetes: ['kubernetes', 'k8s'],
+  Monorepos: ['monorepo', 'monorepos', 'nx', 'turborepo'],
+  'Bluetooth LE': ['bluetooth', 'ble', 'bluetooth le'],
+  Experimentation: ['a/b testing', 'experimentation', 'experiments'],
+  Analytics: ['analytics', 'amplitude', 'mixpanel'],
+  Leadership: ['leadership', 'led a team', 'team lead', 'tech lead'],
+  Hiring: ['hiring', 'recruiting', 'interviewing'],
+  Roadmapping: ['roadmap', 'roadmapping', 'roadmaps'],
+};

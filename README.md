@@ -9,6 +9,17 @@ A mobile-first, Tinder-style job-matching web app with an emerald-green identity
 - Framer Motion for spring-based drag physics and transitions
 - Lucide icons, Plus Jakarta Sans
 
+## Repository layout
+
+| Path | What |
+| --- | --- |
+| `src/` | React app (web + Android UI) |
+| `android/` | Capacitor Android project (Google Play) |
+| `server/` | NestJS API on Cloud Run ([server/README.md](server/README.md)) |
+| `infra/terraform/` | GCP infrastructure |
+| `.github/workflows/` | CI, API deploy, Android release to Play |
+| `docs/ARCHITECTURE.md` | **System architecture, scaling plan, Play publishing checklist** |
+
 ## Getting started
 
 ```bash
@@ -17,6 +28,19 @@ npm run dev      # start the dev server
 npm run build    # type-check + production build
 npm run lint     # oxlint
 ```
+
+## Android
+
+Requires JDK 21 and the Android SDK (platform 37).
+
+```bash
+npm run build && npx cap sync android
+npx cap open android                     # Android Studio, or:
+cd android && ./gradlew assembleDebug     # app/build/outputs/apk/debug/app-debug.apk
+./gradlew bundleRelease                   # signed AAB for Play (see android/keystore.properties.example)
+```
+
+Releases to Google Play run from CI when you push a `vX.Y.Z` tag. See [docs/ARCHITECTURE.md §9](docs/ARCHITECTURE.md).
 
 ## Screens
 
@@ -37,6 +61,5 @@ npm run lint     # oxlint
 
 ## Data & integrations
 
-- Jobs are mock data in `src/data/jobs.ts`; match scores are static.
-- Sending the email is simulated in `src/lib/email.ts`. Replace `sendApplicationLink` with a real API call when a backend is available.
+- The UI still runs on mock data (`src/data/jobs.ts`) and a simulated email (`src/lib/email.ts`). The backend in `server/` implements the real flow; connecting the UI to it is the next step ([docs/ARCHITECTURE.md §12](docs/ARCHITECTURE.md)).
 - Profile, matches, saved, and passed jobs persist in `localStorage` (`greenlight:*` keys). Resume files are not uploaded anywhere; only the file name and size are stored.

@@ -3,6 +3,7 @@ import { ArrowUpRight, Heart, Loader2, MailCheck, Star, Trash2 } from 'lucide-re
 import { useState, type ReactNode } from 'react'
 import { formatDate } from '../lib/format'
 import type { Job, MatchedJob, SavedJob } from '../types'
+import { openExternal } from '../lib/native'
 import { CompanyLogo } from './CompanyLogo'
 
 interface MatchesViewProps {
@@ -96,6 +97,7 @@ export function MatchesView({ matches, saved, email, onMatchSaved, onRemoveSaved
                         href={job.applyUrl}
                         target="_blank"
                         rel="noopener noreferrer"
+                        onClick={openExternal}
                         className="bg-brand-gradient inline-flex items-center gap-1 rounded-full px-4 py-2 text-sm font-bold text-white shadow-glow transition hover:brightness-105 active:scale-95"
                       >
                         Apply

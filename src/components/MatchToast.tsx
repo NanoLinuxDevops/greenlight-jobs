@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { ExternalLink, MailCheck } from 'lucide-react'
 import { useEffect } from 'react'
+import { openExternal } from '../lib/native'
 import type { Job } from '../types'
 
 interface MatchToastProps {
@@ -87,7 +88,10 @@ export function MatchToast({ job, email, onDismiss }: MatchToastProps) {
                 href={job.applyUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={onDismiss}
+                onClick={(e) => {
+                  openExternal(e)
+                  onDismiss()
+                }}
                 className="bg-brand-gradient flex flex-1 items-center justify-center gap-1.5 rounded-xl py-2.5 text-sm font-bold text-white shadow-glow transition active:scale-[0.98]"
               >
                 Open Link Now

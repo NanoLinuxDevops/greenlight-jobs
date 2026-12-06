@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Greenlight</string>
+    <string name="title_activity_main">Greenlight</string>
+    <string name="package_name">com.greenlight.jobs</string>
+    <string name="custom_url_scheme">com.greenlight.jobs</string>
+</resources>

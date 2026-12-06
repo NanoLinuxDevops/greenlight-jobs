@@ -8,6 +8,7 @@ import { ProfileView } from './components/ProfileView'
 import { SwipeDeck } from './components/SwipeDeck'
 import { JOBS } from './data/jobs'
 import { sendApplicationLink } from './lib/email'
+import { useBackHandler } from './lib/native'
 import { usePersistentState } from './lib/storage'
 import type { Job, MatchedJob, Profile, SavedJob, SwipeDirection } from './types'
 
@@ -126,6 +127,9 @@ export default function App() {
   }
 
   const showOnboarding = !profile || replacingResume
+
+  useBackHandler(!showOnboarding && view !== 'deck', () => setView('deck'))
+  useBackHandler(!!profile && replacingResume, () => setReplacingResume(false))
 
   return (
     <div className="min-h-full bg-canvas sm:grid sm:place-items-center sm:bg-[radial-gradient(ellipse_at_top,#d1fae5_0%,#f8fafc_55%)] sm:py-6">

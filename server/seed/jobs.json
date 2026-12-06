@@ -1,0 +1,305 @@
+[
+  {
+    "externalId": "verdant-senior-frontend",
+    "postedDaysAgo": 2,
+    "company": "Verdant Labs",
+    "logoColor": "#10B981",
+    "title": "Senior Frontend Engineer",
+    "salary": "$150k – $185k",
+    "location": "San Francisco, CA",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Design Systems",
+      "Accessibility"
+    ],
+    "summary": "Own the component platform powering our climate-analytics dashboards and help ship delightful, accessible UI to 40k+ teams.",
+    "description": "Verdant Labs builds carbon-accounting software used by sustainability teams worldwide. As a Senior Frontend Engineer you will lead the evolution of our React design system, partner closely with product designers, and set the bar for performance and accessibility across every surface of the product.",
+    "responsibilities": [
+      "Lead architecture of our shared React + TypeScript component library",
+      "Drive WCAG 2.2 AA compliance across the product",
+      "Mentor engineers through code reviews and pairing",
+      "Collaborate with design on motion and interaction patterns"
+    ],
+    "requirements": [
+      "5+ years building production web apps with React",
+      "Deep TypeScript knowledge",
+      "Experience maintaining a design system at scale",
+      "Strong eye for detail and micro-interactions"
+    ],
+    "applyUrl": "https://example.com/careers/verdant-labs/senior-frontend-engineer"
+  },
+  {
+    "externalId": "northwind-fullstack",
+    "postedDaysAgo": 0.20833333333333334,
+    "company": "Northwind Health",
+    "logoColor": "#0EA5E9",
+    "title": "Full-Stack Engineer, Patient Apps",
+    "salary": "$135k – $165k",
+    "location": "Austin, TX",
+    "workMode": "Hybrid",
+    "employmentType": "Full-time",
+    "skills": [
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "GraphQL"
+    ],
+    "summary": "Build patient-facing scheduling and messaging experiences that help 2M people get care faster every month.",
+    "description": "Northwind Health is modernizing how patients book, message, and follow up with their care teams. You will work across our Node.js GraphQL API and React web app, owning features end-to-end from database schema to pixel-perfect UI.",
+    "responsibilities": [
+      "Ship end-to-end features across API and web client",
+      "Design performant PostgreSQL schemas and queries",
+      "Improve reliability with tests, tracing, and alerts"
+    ],
+    "requirements": [
+      "3+ years of full-stack experience",
+      "Production experience with Node.js and React",
+      "Comfort with relational data modeling",
+      "Healthcare or HIPAA experience is a plus"
+    ],
+    "applyUrl": "https://example.com/careers/northwind-health/full-stack-engineer"
+  },
+  {
+    "externalId": "canopy-product-designer",
+    "postedDaysAgo": 1,
+    "company": "Canopy",
+    "logoColor": "#84CC16",
+    "title": "Product Engineer, Growth",
+    "salary": "$140k – $170k",
+    "location": "New York, NY",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "skills": [
+      "React",
+      "Experimentation",
+      "Analytics",
+      "Next.js"
+    ],
+    "summary": "Run fast experiments across onboarding and activation funnels for a fast-growing personal finance app.",
+    "description": "Canopy helps young professionals build wealth with automated savings. Our growth team runs dozens of experiments a quarter. You will design, build, and analyze experiments with a high degree of autonomy.",
+    "responsibilities": [
+      "Build and launch A/B tests across web and mobile web",
+      "Partner with data science to define success metrics",
+      "Own the onboarding funnel end-to-end"
+    ],
+    "requirements": [
+      "3+ years shipping user-facing product",
+      "Experience with Next.js or similar frameworks",
+      "Data-driven mindset and SQL familiarity"
+    ],
+    "applyUrl": "https://example.com/careers/canopy/product-engineer-growth"
+  },
+  {
+    "externalId": "orbit-mobile",
+    "postedDaysAgo": 3,
+    "company": "Orbit Robotics",
+    "logoColor": "#6366F1",
+    "title": "Mobile Engineer (React Native)",
+    "salary": "$145k – $175k",
+    "location": "Seattle, WA",
+    "workMode": "On-site",
+    "employmentType": "Full-time",
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "Bluetooth LE",
+      "Animations"
+    ],
+    "summary": "Craft the companion app that lets warehouse teams pair, monitor, and command autonomous robots in real time.",
+    "description": "Orbit Robotics builds autonomous mobile robots for logistics. Our companion app is the primary interface between operators and fleets. You will build real-time telemetry views, BLE pairing flows, and buttery-smooth gesture interactions.",
+    "responsibilities": [
+      "Build real-time fleet monitoring screens",
+      "Own BLE pairing and device provisioning flows",
+      "Polish gesture-driven interactions and animations"
+    ],
+    "requirements": [
+      "3+ years with React Native in production",
+      "Experience with native modules (iOS/Android)",
+      "Interest in robotics or hardware"
+    ],
+    "applyUrl": "https://example.com/careers/orbit-robotics/mobile-engineer"
+  },
+  {
+    "externalId": "lumen-design-engineer",
+    "postedDaysAgo": 0.25,
+    "company": "Lumen Studio",
+    "logoColor": "#F59E0B",
+    "title": "Design Engineer",
+    "salary": "$130k – $160k",
+    "location": "London, UK",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "skills": [
+      "CSS",
+      "Framer Motion",
+      "Figma",
+      "React"
+    ],
+    "summary": "Bridge design and engineering on a small team building creative tools for independent filmmakers.",
+    "description": "Lumen Studio makes collaborative editing tools for indie filmmakers. As a Design Engineer you will prototype in code, refine motion, and turn rough Figma explorations into production-ready interfaces.",
+    "responsibilities": [
+      "Prototype interactions directly in code",
+      "Maintain motion guidelines and tokens",
+      "Ship polished UI alongside product engineers"
+    ],
+    "requirements": [
+      "Portfolio of shipped, interaction-heavy work",
+      "Expert CSS and modern React",
+      "Fluency in Figma"
+    ],
+    "applyUrl": "https://example.com/careers/lumen-studio/design-engineer"
+  },
+  {
+    "externalId": "tidewater-platform",
+    "postedDaysAgo": 4,
+    "company": "Tidewater Bank",
+    "logoColor": "#0F766E",
+    "title": "Platform Engineer, Developer Experience",
+    "salary": "$155k – $190k",
+    "location": "Boston, MA",
+    "workMode": "Hybrid",
+    "employmentType": "Full-time",
+    "skills": [
+      "CI/CD",
+      "TypeScript",
+      "Kubernetes",
+      "Monorepos"
+    ],
+    "summary": "Make 400 engineers faster by owning build tooling, CI pipelines, and the internal developer portal.",
+    "description": "Tidewater is a digital-first bank. The Developer Experience team owns everything between an engineer’s laptop and production: monorepo tooling, CI/CD, preview environments, and the internal developer portal.",
+    "responsibilities": [
+      "Speed up CI pipelines and build caching",
+      "Maintain the internal developer portal",
+      "Run developer-productivity surveys and act on results"
+    ],
+    "requirements": [
+      "4+ years in platform or infrastructure roles",
+      "Experience with Kubernetes and CI systems",
+      "Strong TypeScript or Go skills"
+    ],
+    "applyUrl": "https://example.com/careers/tidewater-bank/platform-engineer"
+  },
+  {
+    "externalId": "pixelforge-ui",
+    "postedDaysAgo": 7,
+    "company": "Pixelforge",
+    "logoColor": "#EC4899",
+    "title": "UI Engineer, Game Launcher",
+    "salary": "$120k – $150k",
+    "location": "Los Angeles, CA",
+    "workMode": "Remote",
+    "employmentType": "Contract",
+    "skills": [
+      "React",
+      "WebGL",
+      "Electron",
+      "Performance"
+    ],
+    "summary": "Build the desktop launcher and storefront players see before every match — fast, beautiful, and rock solid.",
+    "description": "Pixelforge is an indie game studio with a cult-favorite competitive title. You will rebuild our Electron launcher with a focus on startup performance and rich, animated storefront experiences.",
+    "responsibilities": [
+      "Rebuild the launcher UI in React + Electron",
+      "Optimize cold-start performance",
+      "Ship animated storefront and news surfaces"
+    ],
+    "requirements": [
+      "Experience with Electron or desktop web apps",
+      "Strong performance-profiling skills",
+      "Passion for games"
+    ],
+    "applyUrl": "https://example.com/careers/pixelforge/ui-engineer"
+  },
+  {
+    "externalId": "brightpath-eng-manager",
+    "postedDaysAgo": 2,
+    "company": "Brightpath",
+    "logoColor": "#8B5CF6",
+    "title": "Engineering Manager, Learning Platform",
+    "salary": "$170k – $205k",
+    "location": "Chicago, IL",
+    "workMode": "Hybrid",
+    "employmentType": "Full-time",
+    "skills": [
+      "Leadership",
+      "React",
+      "Hiring",
+      "Roadmapping"
+    ],
+    "summary": "Lead a team of 7 engineers building the interactive course player used by 300 universities.",
+    "description": "Brightpath powers online learning for universities. You will lead the Learning Platform team, growing engineers, shaping the roadmap with product, and keeping delivery healthy.",
+    "responsibilities": [
+      "Manage and grow a team of 7 engineers",
+      "Partner with product on quarterly roadmaps",
+      "Own hiring for the team"
+    ],
+    "requirements": [
+      "2+ years managing engineering teams",
+      "Hands-on background in web development",
+      "Excellent communication skills"
+    ],
+    "applyUrl": "https://example.com/careers/brightpath/engineering-manager"
+  },
+  {
+    "externalId": "atlas-data-viz",
+    "postedDaysAgo": 3,
+    "company": "Atlas Freight",
+    "logoColor": "#EF4444",
+    "title": "Frontend Engineer, Data Visualization",
+    "salary": "$125k – $155k",
+    "location": "Denver, CO",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "skills": [
+      "D3.js",
+      "React",
+      "TypeScript",
+      "Maps"
+    ],
+    "summary": "Visualize live freight movement across North America with fast, interactive maps and charts.",
+    "description": "Atlas Freight is a logistics marketplace. Shippers rely on our live dashboards to track millions of dollars of freight. You will build high-performance maps and charts that stay smooth with tens of thousands of data points.",
+    "responsibilities": [
+      "Build interactive charts with D3 and React",
+      "Render live vehicle positions on maps",
+      "Profile and optimize rendering performance"
+    ],
+    "requirements": [
+      "Experience with D3 or similar visualization libraries",
+      "Strong React + TypeScript fundamentals",
+      "Mapping (Mapbox / deck.gl) experience is a plus"
+    ],
+    "applyUrl": "https://example.com/careers/atlas-freight/frontend-data-viz"
+  },
+  {
+    "externalId": "fernway-junior",
+    "postedDaysAgo": 0.5,
+    "company": "Fernway",
+    "logoColor": "#14B8A6",
+    "title": "Software Engineer II",
+    "salary": "$110k – $135k",
+    "location": "Portland, OR",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "skills": [
+      "JavaScript",
+      "Testing",
+      "REST APIs",
+      "React"
+    ],
+    "summary": "Join a friendly product team building booking software for outdoor adventure guides and small tour operators.",
+    "description": "Fernway helps small outdoor businesses manage bookings, waivers, and payments. You will ship features across our React frontend and REST APIs with lots of mentorship and ownership.",
+    "responsibilities": [
+      "Build features across frontend and backend",
+      "Write thorough automated tests",
+      "Talk directly with customers to understand their needs"
+    ],
+    "requirements": [
+      "2+ years of professional software experience",
+      "Solid JavaScript and React fundamentals",
+      "Curiosity and a love of the outdoors"
+    ],
+    "applyUrl": "https://example.com/careers/fernway/software-engineer-ii"
+  }
+]

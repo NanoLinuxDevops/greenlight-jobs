@@ -1,0 +1,10 @@
+project_id           = "greenlight-prod"
+environment          = "prod"
+region               = "europe-west1"
+email_from           = "links@yourdomain.com"
+alert_email          = "oncall@yourdomain.com"
+db_tier              = "db-custom-1-3840"
+db_high_availability = true
+api_min_instances    = 1
+api_max_instances    = 10
+cors_origins         = ["https://localhost", "capacitor://localhost", "https://app.yourdomain.com"]

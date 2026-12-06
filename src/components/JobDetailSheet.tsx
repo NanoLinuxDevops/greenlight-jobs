@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { Banknote, Check, Heart, MapPin, Sparkles, X } from 'lucide-react'
 import { useEffect } from 'react'
+import { useBackHandler } from '../lib/native'
 import type { Job } from '../types'
 import { CompanyLogo } from './CompanyLogo'
 
@@ -12,6 +13,8 @@ interface JobDetailSheetProps {
 }
 
 export function JobDetailSheet({ job, onClose, onPass, onMatch }: JobDetailSheetProps) {
+  useBackHandler(!!job, onClose)
+
   useEffect(() => {
     if (!job) return
     const onKey = (e: KeyboardEvent) => {
